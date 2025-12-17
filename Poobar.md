@@ -80,7 +80,7 @@ Use 'poobar tabs' for custom themes unless this ones features are desired.
 ## Basic JSplitter Guide
 To configure a JSplitter panel right click it and select 'Panel Properties' or 'Configure panel...'  
 'Configure panel...' can also be accessed inside the [CUI Layout](#theme-structure) editor, click the desired JSplitter inside the editor and select 'Configure panel...'
-<img width="2424" height="1295" alt="context_menu" src="https://github.com/user-attachments/assets/ec5e7b89-729f-428c-955c-1deeca57db0f" />
+<img width="1364" height="727" alt="context_menu_2" src="https://github.com/user-attachments/assets/405413e3-6710-40ce-8cc0-3587a260e512" />
 
 Either of these will open the JSplitter configuration:
 <img width="682" height="268" alt="jsplitter_configuration" src="https://github.com/user-attachments/assets/e72c016a-8098-4d4b-93ff-f2b42e9badc0" />
