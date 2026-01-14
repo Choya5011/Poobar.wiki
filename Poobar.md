@@ -16,9 +16,10 @@
 * personal rec: [foo_scrobble](https://www.foobar2000.org/components/view/foo_scrobble) is a component that syncs playcount/scrobbles to last.fm.
 
 **Lyric Components:**
-* OpenLyrics: more plug & play, included in fcl presets
-* ESLyric: extremely customizable, not included in fcl presets
-* The font used for Lyrics in this theme is "UD Digi Kyokasho NP-R". To change font:
+* ESLyric: extremely customizable.
+* OpenLyrics: more plug & play, not an issue in this case since ESLyric profile is included.
+* Refer to this [README](https://github.com/Choya5011/Poobar/blob/main/fcl%20presets/Poobar/README.md) for more info.
+* The font used for Lyrics in this theme is "UD Digi Kyokasho NP-B, 24pt". To change font if not imported properly:
   * OpenLyrics: Preferences -> Tools -> OpenLyrics -> Display -> check Custom font -> select font
   * ESLyric: Richt Click -> Panel Options... -> Font & Color
 
