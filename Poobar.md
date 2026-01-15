@@ -63,16 +63,16 @@ If the title of any of these are changed & the MP script isn't adjusted for it t
 
 **Customization:**
 * For basic layout adjustment such as adjusting control panel height the main panels properties need to be accessed:
-    * Preferences -> Display -> Columns UI -> Layout -> select topmost JSplitter -> Configure panel... -> Properties
+    * Preferences -> Display -> Columns UI -> Layout -> select [topmost JSplitter](#theme-structure) -> Configure panel... -> Properties
     * This provides 4 basic adjustments, deeper layout adjustment requires editing the script.
-* For deeper customization or making custom themes responsive the script contains the updateLayout function, see its instruction comment for further info on customizing this.
+* For deeper customization or making custom themes responsive the script contains the updateLayout function, see its instruction comment inside the script for further info on customizing this.
 
 ## poobar tabs
-A tab script that scales with tab panel size & adjusts tabs to take all horizontal/vertical space.
+A tab script that scales with tab panel size & adjusts tabs to take all horizontal/vertical space depending on chosen orientation.
 
 ## poobar tabs pt
 A slightly modified version of 'poobar tabs' meant for the ESLyric presets.  
-Behaves slightly different in terms of visuals & uses pseudo transparency.  
+Behaves slightly different in terms of some visuals & uses pseudo transparency.  
 Use 'poobar tabs' for custom themes unless this ones features are desired.
 
 # Theme Structure
