@@ -40,6 +40,11 @@
 3. If ever locked out of access to preferences button: ctrl + p
 
 # Script Descriptions
+**JSplitter/SMP compatibility**
+The Main Panel script strictly requires JSplitter & can not be used with SMP (Spider Monkey Panel) since it utilizes its splitter functionality.
+The other scripts should in theory be compatible with SMP (Spider Monkey Panel).
+
+**Note**
 Most visual scripts support system, dynamic & custom colors. Dynamic album art background & custom image background.  
 See [complete](https://github.com/Choya5011/Poobar/tree/main/profile/poobar-scripts/poobar/complete) directory for scripts.
 
