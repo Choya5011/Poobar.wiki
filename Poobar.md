@@ -49,7 +49,7 @@ Modified from the original Fluent Control Panel by eurekagliese.
 Original Reddit page: [eureka theme](https://www.reddit.com/r/foobar2000/comments/1mhdyy5/comment/n6ve749/)  
 
 **Description**  
-A control panel that uses the Segoe Fluent Icons font for its icons & the panel that inspired the Poobar theme.  
+A control panel that uses the Segoe Fluent Icons font for its icons & the panel that inspired this theme.  
 Adjusts item placement based on panel size.  
 
 **Customization**
