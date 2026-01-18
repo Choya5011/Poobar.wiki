@@ -44,9 +44,17 @@ Most visual scripts support system, dynamic & custom colors. Dynamic album art b
 See [complete](https://github.com/Choya5011/Poobar/tree/main/profile/poobar-scripts/poobar/complete) directory for scripts.
 
 ## Fluent Control Panel  
-A control panel that uses the Segoe Fluent Icons font for its icons & the panel this theme is centered around.  
+**Credit**  
 Modified from the original Fluent Control Panel by eurekagliese.  
+Original Reddit page: [eureka theme](https://www.reddit.com/r/foobar2000/comments/1mhdyy5/comment/n6ve749/)  
+
+**Description**  
+A control panel that uses the Segoe Fluent Icons font for its icons & the panel this theme is centered around.  
 Adjusts item placement based on panel size.  
+
+**Customization**
+Custom waveform height & y position are accessible by right clicking the control panel area & selecting ```Panel Properties```. See wiki [JSplitter guide](https://github.com/Choya5011/Poobar/wiki/Poobar#basic-jsplitter-guide) for images.  
+Refer to [Not-A-Waveform-Seekbar-SMP](https://github.com/regorxxx/Not-A-Waveform-Seekbar-SMP) repo for available waveform presets. These are accessible by right-clicking the waveform area.  
 Clicking the album art will perform a media library search on the artist. The rest is self-explanatory.
 
 ## Poobar Main Panel
