@@ -5,6 +5,8 @@
 4. [Basic JSplitter Guide](#basic-jsplitter-guide)
 
 # Useful to know
+**DISCLAIMER: this section contains component recommendations that can help expand the theme outside its current capabilities. These are merely suggestions nor should you expect extensive support from me on implementing these.**  
+
 **Components & Packages**  
 * Components and packages are included in the profile and updated periodically (not continuously). Minor delays between updates may occur.  
 * If any included components/packages already exist in Foobar2000, their version may be replaced for this reason (be it an update or rollback).
@@ -12,7 +14,7 @@
 
 **Customizing:**
 * [Right-click](#basic-jsplitter-guide) panels to see the context menu options for that panel. If panel has searchbar or scrollbar preferably right click there to get correct menu.
-* Component recomendations for customizing the title bar: [UI-Wizard](https://github.com/The-Wizardium/UI-Wizard/) | [foo_openhacks](https://github.com/ttsping/foo_openhacks) | UI Hacks (32-bit)
+* Component recommendations for customizing the title bar: [UI-Wizard](https://github.com/The-Wizardium/UI-Wizard/) | [foo_openhacks](https://github.com/ttsping/foo_openhacks) | UI Hacks (32-bit)
 
 **Stats tracking:**
 * Playcount toggle in PL view: foo_playcount or lastfm_playcount. Both components store their own local DB.
