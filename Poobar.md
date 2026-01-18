@@ -5,7 +5,7 @@
 4. [Basic JSplitter Guide](#basic-jsplitter-guide)
 
 # Useful to know
-**DISCLAIMER: this section contains component recommendations that can help expand the theme outside its current capabilities. These are merely suggestions nor should you expect extensive support from me on implementing these.**  
+**DISCLAIMER: this section contains component recommendations that can help expand the theme outside its stock capabilities & visuals. These are merely suggestions nor should you expect extensive support from me on implementing these.**  
 
 **Components & Packages**  
 * Components and packages are included in the profile and updated periodically (not continuously). Minor delays between updates may occur.  
