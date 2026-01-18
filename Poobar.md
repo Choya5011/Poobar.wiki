@@ -44,8 +44,8 @@ Most visual scripts support system, dynamic & custom colors. Dynamic album art b
 See [complete](https://github.com/Choya5011/Poobar/tree/main/profile/poobar-scripts/poobar/complete) directory for scripts.  
 
 **JSplitter/SMP compatibility**  
-The Main Panel script strictly requires JSplitter & can not be used with SMP (Spider Monkey Panel) since it utilizes its splitter functionality.
-The other scripts should in theory be compatible with SMP (Spider Monkey Panel).
+The Main Panel script strictly requires JSplitter & can not be used with SMP (Spider Monkey Panel) since it utilizes its splitter functionality.  
+The other scripts should in theory be compatible with SMP.
 
 ## Fluent Control Panel  
 **Credit**  
