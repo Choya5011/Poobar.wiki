@@ -47,9 +47,10 @@ See [complete](https://github.com/Choya5011/Poobar/tree/main/profile/poobar-scri
 
 **JSplitter/SMP compatibility**  
 The following scripts strictly require JSplitter & can not be used with Spider Monkey Panel:
-- Main Panel
-- Fluent Control Panel
-- Any tab scripts
+* Main Panel
+* Fluent Control Panel
+* Any tab scripts
+
 Since they utilize its splitter functionality
 
 ## Fluent Control Panel  
