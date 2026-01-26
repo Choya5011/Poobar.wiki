@@ -42,6 +42,12 @@
 3. If ever locked out of access to preferences button: ctrl + p
 
 # Script Descriptions
+**Using Scripts Individually**  
+To use a script individually from the theme simply place the poobar-scripts folder in the root directory.  
+Then place a JSplitter or SMP in your layout, configure its in-memory script to import one of the "complete" scripts included with the theme.  
+Example: ```include(fb.ProfilePath + 'poobar-scripts\\poobar\\complete\\Fluent Control Panel.js');```
+
+**Colors & Background**  
 Most visual scripts support system, dynamic & custom colors. Dynamic album art background & custom image background.  
 See [complete](https://github.com/Choya5011/Poobar/tree/main/profile/poobar-scripts/poobar/complete) directory for scripts.  
 
