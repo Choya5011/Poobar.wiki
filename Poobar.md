@@ -7,6 +7,11 @@
 # Useful to know
 **DISCLAIMER: this section contains component recommendations that can help expand the theme outside its stock capabilities & visuals. These are merely suggestions nor should you expect extensive support from me on implementing these.**  
 
+**Updating**  
+If there has been an update you can choose for either a full re-install or just replacing the updated files.  
+Just replacing the ```poobar-scripts``` folder if only the scripts have been modified for example.  
+Note that a full re-install will reset any settings you may have modified in your personal install since the CUI config will get replaced.
+
 **Components & Packages**  
 * Components and packages are included in the profile and updated periodically (not continuously). Minor delays between updates may occur.  
 * If any included components/packages already exist in Foobar2000, their version may be replaced for this reason (be it an update or rollback).
@@ -17,9 +22,9 @@
 * Component recommendations for customizing the title bar: [UI-Wizard](https://github.com/The-Wizardium/UI-Wizard/) | [foo_openhacks](https://github.com/ttsping/foo_openhacks) | UI Hacks (32-bit)
 
 **Stats tracking:**
-* Playcount toggle in PL view: foo_playcount or lastfm_playcount. Both components store their own local DB.
+* Playcount toggle in PL view: ```foo_playcount``` or ```lastfm_playcount```. Both components store their own local DB.
 * When using the like/heart buttons make sure both the control panel (seekbar section) and the PL are set to the same mode.
-* personal rec: The foo_lastfm_playcount_sync component includes the option of syncing likes to last.fm.
+* personal rec: The ```foo_lastfm_playcount_sync``` component includes the option of syncing likes to last.fm.
 * personal rec: [foo_scrobble](https://www.foobar2000.org/components/view/foo_scrobble) is a component that syncs playcount/scrobbles to last.fm.
 
 **Lyric Components:**
@@ -37,14 +42,14 @@
 * select multiple tracks -> double click then right click (reason for combo: bugged/incomplete): adds tracks randomly
 
 **Troubleshooting:**
-1. If there is a pop-up about the rating each time the Fluent Control Panel script is loaded: right click the rating stars & set mode to foo_playcount or another mode of choice. This will eliminate the popup.
+1. If there is a pop-up about the rating each time the Fluent Control Panel script is loaded: right click the rating stars & set mode to ```foo_playcount``` or another mode of choice. This will eliminate the popup.
 2. If monitor resolution is changed while foobar is open restart to refresh.
 3. If ever locked out of access to preferences button: ctrl + p
 
 # Script Descriptions
 **Using Scripts Individually**  
 To use a script individually from the theme simply place the poobar-scripts folder in the root directory.  
-Then place a JSplitter or SMP in your layout, configure its in-memory script to import one of the "complete" scripts included with the theme.  
+Then place a JSplitter or SMP in your layout, configure its in-memory script to import one of the ```complete``` scripts included with the theme.  
 Example: ```include(fb.ProfilePath + 'poobar-scripts\\poobar\\complete\\Fluent Control Panel.js');```
 
 **Colors & Background**  
