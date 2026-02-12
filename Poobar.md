@@ -46,6 +46,10 @@ Note that a full re-install will reset any settings you may have modified in you
 2. If monitor resolution is changed while foobar is open restart to refresh.
 3. If ever locked out of access to preferences button: ctrl + p
 
+**Informational note: CUI & DUI**  
+In theory it should be possible to run the theme in DUI, likely with a few script adjustments in both the main panel script and the tab script.  
+But the choice was made to use CUI due to ease of use if edits are to be made.
+
 # Script Descriptions
 **Using Scripts Individually**  
 To use a script individually from the theme simply place the poobar-scripts folder in the root directory.  
