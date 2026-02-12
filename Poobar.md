@@ -118,7 +118,7 @@ In theory it should be possible to run the theme in DUI, likely with a few scrip
 But the choice was made to use CUI due to ease of use if edits are to be made.
 
 **Optimization**  
-An effort was made to reduce RAM usage as much as possible within current capabilities. Startup load times of the scripts have not been prioritized, as they do not significantly impact the user experience besides a slightly longer startup experience. Optimizing these startup load times has not been pursued due to limited skills and time constraints.
+An effort was made to reduce RAM usage as much as possible within current personal capabilities. Startup load times of the scripts have not been prioritized, as they do not significantly impact the user experience besides a slightly longer startup experience. Optimizing these startup load times has not been pursued due to limited skills and time constraints.
 
 # Basic JSplitter Guide
 To configure a JSplitter panel right click it and select 'Panel Properties' or 'Configure panel...'  
