@@ -46,10 +46,6 @@ Note that a full re-install will reset any settings you may have modified in you
 2. If monitor resolution is changed while foobar is open restart to refresh.
 3. If ever locked out of access to preferences button: ctrl + p
 
-**Informational note: CUI & DUI**  
-In theory it should be possible to run the theme in DUI, likely with a few script adjustments in both the main panel script and the tab script.  
-But the choice was made to use CUI due to ease of use if edits are to be made.
-
 # Script Descriptions
 **Using Scripts Individually**  
 To use a script individually from the theme simply place the poobar-scripts folder in the root directory.  
@@ -115,6 +111,14 @@ Use 'poobar tabs' for custom themes unless this ones features are desired.
 - The waveform inside Fluent Control Panel can be swapped out for any waveform panel of choice. As long as it is always the only (or topmost) item inside Fluent Control Panel it will be placed accordingly.
 
 <img width="740" height="546" alt="Layout" src="https://github.com/user-attachments/assets/b2bb14b6-2570-478a-8dbd-a75bf54029c6" />
+
+
+**CUI vs DUI**  
+In theory it should be possible to run the theme in DUI, likely with a few script adjustments in both the main panel script and the tab script.  
+But the choice was made to use CUI due to ease of use if edits are to be made.
+
+**Optimization**  
+An effort was made to reduce RAM usage as much as possible within current capabilities. Startup load times of the scripts have not been prioritized, as they do not significantly impact the user experience besides a slightly longer startup experience. Optimizing these startup load times has not been pursued due to limited skills and time constraints.
 
 # Basic JSplitter Guide
 To configure a JSplitter panel right click it and select 'Panel Properties' or 'Configure panel...'  
