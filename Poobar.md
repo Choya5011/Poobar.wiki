@@ -74,7 +74,7 @@ A control panel that uses the Segoe Fluent Icons font for its icons & the panel 
 Adjusts item placement based on panel size.  
 
 **Customization**
-Custom waveform height & y position are accessible by right clicking the control panel area & selecting ```Panel Properties```. See wiki [JSplitter guide](https://github.com/Choya5011/Poobar/wiki/Poobar#basic-jsplitter-guide) for images.  
+Properties are accessible by right clicking the control panel area & selecting ```Panel Properties```. See wiki [JSplitter guide](https://github.com/Choya5011/Poobar/wiki/Poobar#basic-jsplitter-guide) for images.  
 Refer to [Not-A-Waveform-Seekbar-SMP](https://github.com/regorxxx/Not-A-Waveform-Seekbar-SMP) repo for available waveform presets. These are accessible by right-clicking the waveform area.  
 Clicking the album art will perform a media library search on the artist. The rest is self-explanatory.
 
@@ -105,14 +105,15 @@ Behaves slightly different in terms of some visuals & uses pseudo transparency.
 Use 'poobar tabs' for custom themes unless this ones features are desired.
 
 # Theme Structure
+## Structure
 - Base is a Vertical splitter cause setting the base as a JSplitter makes the JSplitter buggy by having inaccessible panel configuration.
 - Tab Stack contains some pre-configured items. These can be swapped out or removed to taste.
 - Smooth Browser is used as space filler for certain window sizes.
 - The waveform inside Fluent Control Panel can be swapped out for any waveform panel of choice. As long as it is always the only (or topmost) item inside Fluent Control Panel it will be placed accordingly.
 
-<img width="740" height="546" alt="Layout" src="https://github.com/user-attachments/assets/b2bb14b6-2570-478a-8dbd-a75bf54029c6" />
+<img width="740" height="546" alt="Layout" src="https://github.com/user-attachments/assets/b2bb14b6-2570-478a-8dbd-a75bf54029c6" />  
 
-
+## Design choices
 **CUI vs DUI**  
 In theory it should be possible to run the theme in DUI, likely with a few script adjustments in both the main panel script and the tab script.  
 But the choice was made to use CUI due to ease of use if edits are to be made.
