@@ -111,14 +111,14 @@ Use 'poobar tabs' for custom themes unless this ones features are desired.
 - Smooth Browser is used as space filler for certain window sizes.
 - The waveform inside Fluent Control Panel can be swapped out for any waveform panel of choice. As long as it is always the only (or topmost) item inside Fluent Control Panel it will be placed accordingly.
 
-**Split layout structure**
+**Split layout structure**  
 <img width="740" height="546" alt="Layout" src="https://github.com/user-attachments/assets/b2bb14b6-2570-478a-8dbd-a75bf54029c6" />  
 
-**Multi layout structure**
-<img width="740" height="546" alt="multi" src="https://github.com/user-attachments/assets/b36cb014-13bb-4dd5-8540-a5c7f0b459c4" />
+**Multi layout structure**  
+<img width="740" height="546" alt="multi" src="https://github.com/user-attachments/assets/b36cb014-13bb-4dd5-8540-a5c7f0b459c4" />  
 
-**Multi structure example**
-<img width="1686" height="698" alt="multi_structure" src="https://github.com/user-attachments/assets/f16d8902-2806-428d-8d75-f0ec8d711ea5" />
+**Multi structure example**  
+<img width="793" height="329" alt="Illustration2" src="https://github.com/user-attachments/assets/224e4b9d-028c-44a3-8a61-e492c561f5b7" />  
 
 ## Design choices
 **CUI vs DUI**  
