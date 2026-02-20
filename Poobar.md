@@ -73,7 +73,7 @@ Original Reddit page: [eureka theme](https://www.reddit.com/r/foobar2000/comment
 A control panel that uses the Segoe Fluent Icons font for its icons & the panel that inspired this theme.  
 Adjusts item placement based on panel size.  
 
-**Customization**
+**Customization**  
 Properties are accessible by right clicking the control panel area & selecting ```Panel Properties```. See wiki [JSplitter guide](https://github.com/Choya5011/Poobar/wiki/Poobar#basic-jsplitter-guide) for images.  
 Refer to [Not-A-Waveform-Seekbar-SMP](https://github.com/regorxxx/Not-A-Waveform-Seekbar-SMP) repo for available waveform presets. These are accessible by right-clicking the waveform area.  
 Clicking the album art will perform a media library search on the artist. The rest is self-explanatory.
