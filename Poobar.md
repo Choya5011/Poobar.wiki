@@ -115,10 +115,10 @@ Use 'poobar tabs' for custom themes unless this ones features are desired.
 <img width="740" height="546" alt="Layout" src="https://github.com/user-attachments/assets/b2bb14b6-2570-478a-8dbd-a75bf54029c6" />  
 
 **Multi layout structure**
-<img width="740" height="546" alt="multi" src="https://github.com/user-attachments/assets/b9683913-36ae-4775-8b57-db9933061437" />
+<img width="740" height="546" alt="multi" src="https://github.com/user-attachments/assets/b36cb014-13bb-4dd5-8540-a5c7f0b459c4" />
 
 **Multi structure example**
-<img width="1686" height="698" alt="multi_structure" src="https://github.com/user-attachments/assets/51391c52-c306-47a0-8f98-86427d39e91b" />  
+<img width="1686" height="698" alt="multi_structure" src="https://github.com/user-attachments/assets/f16d8902-2806-428d-8d75-f0ec8d711ea5" />
 
 ## Design choices
 **CUI vs DUI**  
