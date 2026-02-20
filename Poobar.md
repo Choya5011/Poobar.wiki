@@ -118,6 +118,14 @@ Use 'poobar tabs' for custom themes unless this ones features are desired.
 <img width="740" height="546" alt="multi" src="https://github.com/user-attachments/assets/b36cb014-13bb-4dd5-8540-a5c7f0b459c4" />  
 
 **Multi structure example**  
+As can be seen in the CUI layout editors above, the ```multi``` layout has 4 child panels within the main panel.  
+These being:
+* Tab Stack
+* Playlist View
+* Lyrics
+* Control Panel
+
+The image below is a simple showcase of how the ```multi``` layouts main panel rearranges these children depending on the window state. The ```split``` layout functions similarly, but with other children and one extra child.  
 <img width="793" height="329" alt="Illustration2" src="https://github.com/user-attachments/assets/224e4b9d-028c-44a3-8a61-e492c561f5b7" />  
 
 ## Design choices
