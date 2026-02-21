@@ -18,11 +18,14 @@ Note that a full re-install will reset any settings you may have modified in you
 * The Not-A-Waveform-Seekbar-SMP package checks for updates automatically and will prompt the user when one is available.
 
 ### Customizing
-* After setup the Fluent Control Panel is also usually set to the Not-A-Waveform-Seekbar-SMP waveform seekbar. If this is not desired:  
+**Fluent Control Panel**  
+After setup the Fluent Control Panel is also usually set to the Not-A-Waveform-Seekbar-SMP waveform seekbar. If this is not desired:  
 - To delete: Preferences -> Columns UI -> Layout -> Bottommost JSplitter -> Right-Click -> Remove Panel  
 - To replace: Delete (previous instruct) -> JSplitter it was nested in -> Insert panel -> Panels -> Waveform minibar (mod)  
+
 If deleted the Fluent Control Panel will show an error, simply switch the seekbar mode from waveform to normal.
 
+**General**  
 * [Right-click](#basic-jsplitter-guide) panels to see the context menu options for that panel. If panel has searchbar or scrollbar preferably right click there to get correct menu.
 * Component recommendations for customizing the title bar: [UI-Wizard](https://github.com/The-Wizardium/UI-Wizard/) | [foo_openhacks](https://github.com/ttsping/foo_openhacks) | UI Hacks (32-bit)
 
@@ -31,9 +34,8 @@ If deleted the Fluent Control Panel will show an error, simply switch the seekba
 * personal rec: The ```foo_lastfm_playcount_sync``` component includes the option of syncing likes to last.fm.
 * personal rec: [foo_scrobble](https://www.foobar2000.org/components/view/foo_scrobble) is a component that syncs playcount/scrobbles to last.fm.
 
-### Lyric Components
+### Lyrics
 * The font used for Lyrics in this theme is "UD Digi Kyokasho NP-B, 24pt". To change font if not imported properly:
-  * OpenLyrics: Preferences -> Tools -> OpenLyrics -> Display -> check Custom font -> select font
   * ESLyric: Richt Click -> Panel Options... -> Font & Color
 
 ### Queue button instructions
