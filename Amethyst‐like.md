@@ -1,7 +1,7 @@
 WIP, placeholder page. Refer to the Poobar [wiki](https://github.com/Choya5011/Poobar/wiki/Poobar) page for Poobar related info.
 
 **Current state**  
-<img width="973" height="529" alt="amethyst_wip" src="https://github.com/user-attachments/assets/1739ff0c-aab7-44bb-81ac-75cfac27a036" />
+<img width="922" height="501" alt="amethyst_wip" src="https://github.com/user-attachments/assets/a583365d-376c-424b-932d-061573e613a0" />
 
 **Goal (sort of)**  
 [Amethyst](https://github.com/Geoxor/amethyst)
