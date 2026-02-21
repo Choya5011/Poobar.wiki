@@ -82,11 +82,13 @@ Clicking the album art will perform a media library search on the artist. The re
 All panels are placed inside one main JSplitter with the MP script as panel placement script.
 
 Relies on (custom) panel title to place panels. These are accessible inside the CUI layout editor.  
-The main panel currently has 4 panels it looks out for titled:
-* 'Fluent Control Panel'
-* '' (Playlist View: Segoe Fluent Icons MusicNote, unicode: ec4f)
-* '' (Tab Stack: Segoe Fluent Icons MapLayers, unicode: e81e)
-* 'Smooth Browser'
+Example:  
+```
+let fluentControlPanel; try { fluentControlPanel = window.GetPanel('Fluent Control Panel'); } catch (e) { fluentControlPanel = null; }
+```  
+The ```window``` ```GetPanel(caption)``` is used in this case which relies on the panels' caption.  
+```GetPanelByIndex(index)``` is also an option, but is a bit more inflexible depending on the use case. This one is used for the tab script.
+
 
 If the title of any of these are changed & the MP script isn't adjusted for it the MP can not fetch the panel.
 
