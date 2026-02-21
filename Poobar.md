@@ -81,7 +81,7 @@ Clicking the album art will perform a media library search on the artist. The re
 ## Poobar Main Panel
 All panels are placed inside one main JSplitter with the MP script as panel placement script.
 
-Relies on (custom) panel title to place panels. These are accessible inside the CUI layout editor.  
+Relies on (custom) panel captions to place panels. These are accessible inside the CUI layout editor.  
 Example:  
 ```
 let fluentControlPanel; try { fluentControlPanel = window.GetPanel('Fluent Control Panel'); } catch (e) { fluentControlPanel = null; }
@@ -90,7 +90,7 @@ The ```window``` ```GetPanel(caption)``` is used in this case which relies on th
 ```GetPanelByIndex(index)``` is also an option, but is a bit more inflexible depending on the use case. This one is used for the tab script.
 
 
-If the title of any of these are changed & the MP script isn't adjusted for it the MP can not fetch the panel.
+If the caption of any of the panels are changed & the MP script isn't adjusted for it the MP can not fetch the panel.
 
 **Customization:**
 * For basic layout adjustment such as adjusting control panel height the main panels properties need to be accessed:
