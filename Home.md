@@ -4,7 +4,7 @@ Welcome to the Poobar wiki, see following wiki pages:
 2. [Poobar](https://github.com/Choya5011/Poobar/wiki/Poobar)
 
 ## Amethyst-like Showcase
-<img width="922" height="501" alt="amethyst_wip" src="https://github.com/user-attachments/assets/a8b1e6a1-08d3-4e45-b190-53355f60b478" />
+![amethyst_preview](https://github.com/Choya5011/Poobar/blob/main/gallery/preview_3.png)
 
 ## Poobar Showcase
 ![preview](https://github.com/Choya5011/Poobar/blob/main/gallery/preview.png)  
