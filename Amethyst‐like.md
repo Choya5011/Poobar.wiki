@@ -9,7 +9,7 @@ WIP, placeholder page. Refer to the Poobar [wiki](https://github.com/Choya5011/P
 [Amethyst](https://github.com/Geoxor/amethyst)
 
 Might forever be WIP, however the preset is included due to editing convenience.  
-See this Poobar [wiki](https://github.com/Choya5011/Poobar/wiki/Poobar#swapping-layouts) section. The preset is currently functional, however fully polished.
+See this Poobar [wiki](https://github.com/Choya5011/Poobar/wiki/Swapping-Layouts) section. The preset is currently functional, however not fully polished.
 
 # Script Descriptions
 ## Amethyst Main Panel
