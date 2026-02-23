@@ -16,7 +16,8 @@ After setup the Fluent Control Panel is also usually set to the Not-A-Waveform-S
 - To delete: Preferences -> Columns UI -> Layout -> Bottommost JSplitter -> Right-Click -> Remove Panel  
 - To replace: Delete (previous instruct) -> JSplitter it was nested in -> Insert panel -> Panels -> Waveform minibar (mod)  
 
-If deleted the Fluent Control Panel will show an error, simply switch the seekbar mode from waveform to normal.
+If deleted the Fluent Control Panel will show an error, simply switch the seekbar mode from waveform to normal.  
+It is recommended to delete it if there are no plans to use it.
 
 **General**  
 * [Right-click](#basic-jsplitter-guide) panels to see the context menu options for that panel. If panel has searchbar or scrollbar preferably right click there to get correct menu.
