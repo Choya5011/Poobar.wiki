@@ -12,10 +12,10 @@ Might forever be WIP, however the preset is included due to editing convenience.
 See this Poobar [wiki](https://github.com/Choya5011/Poobar/wiki/Swapping-Layouts) section. The preset is currently functional, however not fully polished.
 
 # Script Descriptions
-## Amethyst Main Panel
+### Amethyst Main Panel
 It works in the exact same way as [Poobar Main Panel](https://github.com/Choya5011/Poobar/wiki/Poobar#poobar-main-panel) with the tabs option for the miniplayer stripped out and some panels set to float above others.
 
-## Amethyst tabs
+### Amethyst tabs
 Similar to [Poobar Tabs](https://github.com/Choya5011/Poobar/wiki/Poobar#poobar-tabs), but vertical only and uses cube tabs instead of having them take the whole panels height. Also adjusted to ignore a nested tabstack and expand it out of the top menu icon is clicked.
 
 # Theme Structure
