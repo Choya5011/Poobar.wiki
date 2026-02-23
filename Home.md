@@ -1,6 +1,6 @@
 Welcome to the Poobar wiki!  
 
-This is a basic wiki which contains most information regarding this theme.
+This is a basic wiki that contains most information regarding this theme.
 
 For further support, please use the [Issues tracker](https://github.com/Choya5011/Poobar/issues).
 
