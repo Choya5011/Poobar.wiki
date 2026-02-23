@@ -12,4 +12,5 @@ Might forever be WIP, however the preset is included due to editing convenience.
 See this Poobar [wiki](https://github.com/Choya5011/Poobar/wiki/Poobar#swapping-layouts) section. The preset is currently functional, however fully polished.
 
 # Theme Structure
-<img width="740" height="547" alt="amethyst_structure" src="https://github.com/user-attachments/assets/32c17316-cf54-4515-a21d-584a196873cd" />
+<img width="740" height="547" alt="amethyst_structure" src="https://github.com/user-attachments/assets/1ba4c43e-3276-4594-af43-01b64037e3c1" />
+
