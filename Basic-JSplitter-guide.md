@@ -1,3 +1,4 @@
+### Accessing
 To configure a JSplitter panel right click it and select 'Panel Properties' or 'Configure panel...'  
 'Configure panel...' can also be accessed inside the [CUI Layout](#theme-structure) editor, click the desired JSplitter inside the editor and select 'Configure panel...'
 
@@ -6,6 +7,7 @@ To configure a JSplitter panel right click it and select 'Panel Properties' or '
 Either of these will open the JSplitter configuration:
 <img width="682" height="268" alt="jsplitter_configuration" src="https://github.com/user-attachments/assets/e72c016a-8098-4d4b-93ff-f2b42e9badc0" />
 
+### Options
 What can be done with this window:
 - Scripts can be set: a complete sample, custom file or stored in-memory.
 - Packages can be set or update. To update or install a new package select the 'import' option inside the Package manager and select the downloaded package zip file.
