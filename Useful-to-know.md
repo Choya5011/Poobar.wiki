@@ -3,7 +3,8 @@
 ### Updating 
 If there has been an update you can choose for either a full re-install or just replacing the updated files.  
 Just replacing the ```poobar-scripts``` folder if only the scripts have been modified for example.  
-Note that a full re-install will reset any settings you may have modified in your personal install since the CUI config will get replaced.
+Note that a full re-install will reset any settings you may have modified in your personal install since the CUI config will get replaced.  
+A full re-install is generally recommended as changed script properties could leave unused duplicate properties behind, an updated CUI config prevents that.
 
 ### Components & Packages
 * Components and packages are included in the profile and updated periodically (not continuously). Minor delays between updates may occur.  
