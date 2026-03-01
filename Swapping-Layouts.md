@@ -1,6 +1,6 @@
 ### Swapping
 To swap to one of the other layouts simply enter the CUI layout editor and select a layout:  
-<img width="740" height="546" alt="Preferences_Layout_170" src="https://github.com/user-attachments/assets/a5a49c04-b05e-4362-8287-a507315a15e3" />  
+<img width="740" height="546" alt="Preferences_Layout_171" src="https://github.com/user-attachments/assets/211cf866-4f97-4e33-ac62-dfdab7f2844f" />
 Automation for this via ```fb.RunMainMenuCommand('View/Layout/[layout_name]');``` has not been added yet.  
 Note that the ```Amethyst``` layout is a WIP and not fully finished.
 
