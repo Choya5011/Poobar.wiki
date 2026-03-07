@@ -17,15 +17,15 @@ For further support, please use the [Issues tracker](https://github.com/Choya501
 ### Gallery
 **Fluent Control Panel**  
 
-![Control Panel: Seekbar](gallery/control_panel_sb.png)
-![Control Panel: Waveform](gallery/control_panel_wf.png)
+![Control Panel: Seekbar](https://github.com/Choya5011/Poobar/blob/main/gallery/control_panel_sb.png)
+![Control Panel: Waveform](https://github.com/Choya5011/Poobar/blob/main/gallery/control_panel_wf.png)
 [wiki](https://github.com/Choya5011/Poobar/wiki/Poobar#fluent-control-panel)
 
 **Tabs**
 
-![Tabs: Vertical/Horizontal](gallery/tabs.png)
+![Tabs: Vertical/Horizontal](https://github.com/Choya5011/Poobar/blob/main/gallery/tabs.png)
 [wiki](https://github.com/Choya5011/Poobar/wiki/Poobar#poobar-tabs)
 
 **Mini Player**  
 If window gets small enough. Smallest state is Fluent Control Panel only.
-![Mini player](gallery/mini_player.png)
+![Mini player](https://github.com/Choya5011/Poobar/blob/main/gallery/mini_player.png)
