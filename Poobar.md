@@ -32,7 +32,7 @@ Clicking the album art will perform a media library search on the artist. The re
 
 **Nested panels**  
 It is possible to plug in a waveform panel and a spectrum analyzer.  
-Note that the waveform must always be the topmost panel inside the control panel, for the spectrum analyzer this doesn't really matter.
+Note that the waveform must always be the topmost panel inside the control panel, for the spectrum analyzer this doesn't really matter.  
 <img width="740" height="546" alt="Preferences_Layout_178" src="https://github.com/user-attachments/assets/1677cdf9-bb42-4e48-bca5-e3d6e639f4f5" />
 
 
