@@ -30,6 +30,12 @@ Properties are accessible by right clicking the control panel area & selecting `
 Refer to [Not-A-Waveform-Seekbar-SMP](https://github.com/regorxxx/Not-A-Waveform-Seekbar-SMP) repo for available waveform presets. These are accessible by right-clicking the waveform area.  
 Clicking the album art will perform a media library search on the artist. The rest is self-explanatory.
 
+**Nested panels**  
+It is possible to plug in a waveform panel and a spectrum analyzer.  
+Note that the waveform must always be the topmost panel inside the control panel, for the spectrum analyzer this doesn't really matter.
+<img width="740" height="546" alt="Preferences_Layout_178" src="https://github.com/user-attachments/assets/1677cdf9-bb42-4e48-bca5-e3d6e639f4f5" />
+
+
 ## Poobar Main Panel
 All panels are placed inside one main JSplitter with the MP script as panel placement script.
 
