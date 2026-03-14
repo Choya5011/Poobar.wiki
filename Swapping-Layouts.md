@@ -5,10 +5,12 @@ Automation for this via ```fb.RunMainMenuCommand('View/Layout/[layout_name]');``
 Note that the ```Amethyst``` layout is a WIP and not fully finished.
 
 ### Layouts
-| Layout     | Description                 | Memory use  |
-|------------|-----------------------------|-------------|
-| split      | splitscreen preset          | medium      |
-| multi      | triple split preset         | medium      |
-| amethyst   | visualization preset        | high        |
-| split_lite | stripped splitscreen        | low         |
-| multi_lite | stripped tri-splitscreen    | low         |
+| Layout             | Description                 | Memory use  |
+|--------------------|-----------------------------|-------------|
+| amethyst           | visualization preset        | high        |
+| split              | splitscreen preset          | medium      |
+| multi              | triple split preset         | medium      |
+| split_lite         | stripped splitscreen        | low         |
+| multi_lite         | stripped tri-splitscreen    | low         |
+| unified_split_lite | unified background          | low         |
+| unified_multi_lite | unified background          | low         |
