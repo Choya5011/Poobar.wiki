@@ -6,7 +6,7 @@ For further support, please use the [Issues tracker](https://github.com/Choya501
 
 ## Poobar Gallery
 ### Unified Split
-<img width="960" height="540" alt="split_uni_dyn" src="https://github.com/user-attachments/assets/0ec6d2c6-cc39-4412-9cce-e2c872426063" />  
+![preview](https://github.com/Choya5011/Poobar/blob/main/gallery/split_uni_dyn.png)  
 ![preview](https://github.com/Choya5011/Poobar/blob/main/gallery/split_uni_dyn_2.png)  
 ### Split
 ![preview](https://github.com/Choya5011/Poobar/blob/main/gallery/preview.png)  
