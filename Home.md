@@ -5,15 +5,22 @@ This is a basic wiki that contains most information regarding this theme.
 For further support, please use the [Issues tracker](https://github.com/Choya5011/Poobar/issues).
 
 ## Poobar Gallery
-### Unified Split
+Unified: unified background rendering across panels.  
+Regular: per-panel background rendering.
+
+### Split
+**Unified**  
 ![preview](https://github.com/Choya5011/Poobar/blob/main/gallery/split_uni_dyn.png)  
 ![preview](https://github.com/Choya5011/Poobar/blob/main/gallery/split_uni_dyn_2.png)  
-### Split
+
+**Regular**  
 ![preview](https://github.com/Choya5011/Poobar/blob/main/gallery/preview.png)  
-### Unified Multi
-![preview](https://github.com/Choya5011/Poobar/blob/main/gallery/multi_uni.jpg)
 ### Multi
-![preview](https://github.com/Choya5011/Poobar/blob/main/gallery/preview_2.png)
+**Unified**
+![preview](https://github.com/Choya5011/Poobar/blob/main/gallery/multi_uni.jpg)  
+
+**Regular**  
+![preview](https://github.com/Choya5011/Poobar/blob/main/gallery/preview_2.png)  
 
 ## Amethyst-like Gallery
 ![amethyst_preview](https://github.com/Choya5011/Poobar/blob/main/gallery/preview_3.png)
