@@ -1,3 +1,17 @@
+# Background
+### Regular
+**Settings**  
+* Main panel: Unify = false
+* Child panels: Transparency = false
+* JSplitter config Appearance tab: use pseudo-transparency = false
+
+### Unified
+**Settings**
+* Main panel: Unify = true
+* Child panels: Transparency = true
+* JSplitter config Appearance tab: use pseudo-transparency = true
+
+
 # Script Descriptions
 **Using Scripts Individually**  
 To use a script individually from the theme simply place the poobar-scripts folder in the root directory.  
@@ -19,14 +33,13 @@ Since they utilize its splitter functionality
 ## Fluent Control Panel  
 **Credit**  
 Modified from the original Fluent Control Panel by eurekagliese.  
-Original Reddit page: [eureka theme](https://www.reddit.com/r/foobar2000/comments/1mhdyy5/comment/n6ve749/)  
 
 **Description**  
 A control panel that uses the Segoe Fluent Icons font for its icons & the panel that inspired this theme.  
 Adjusts item placement based on panel size.  
 
 **Customization**  
-Properties are accessible by right clicking the control panel area & selecting ```Panel Properties```. See wiki [JSplitter guide](https://github.com/Choya5011/Poobar/wiki/Poobar#basic-jsplitter-guide) for images.  
+Properties are accessible by right clicking the control panel area & selecting ```Panel Properties```. See wiki [JSplitter guide](https://github.com/Choya5011/Poobar/wiki/Basic-JSplitter-guide) for images.  
 Refer to [Not-A-Waveform-Seekbar-SMP](https://github.com/regorxxx/Not-A-Waveform-Seekbar-SMP) repo for available waveform presets. These are accessible by right-clicking the waveform area.  
 Clicking the album art will perform a media library search on the artist. The rest is self-explanatory.
 
