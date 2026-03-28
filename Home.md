@@ -5,25 +5,26 @@ This is a basic wiki that contains most information regarding this theme.
 For further support, please use the [Issues tracker](https://github.com/Choya5011/Poobar/issues).
 
 ## Poobar Gallery
-Unified: unified background rendering across panels.  
-Regular: per-panel background rendering.
+Regular: per-panel background rendering.  
+Unified: unified background rendering across panels.
 
 ### Split
+**Regular**  
+![preview](https://github.com/Choya5011/Poobar/blob/main/gallery/prev_split.png)  
+
 **Unified**  
 ![preview](https://github.com/Choya5011/Poobar/blob/main/gallery/split_uni_dyn.png)  
-![preview](https://github.com/Choya5011/Poobar/blob/main/gallery/split_uni_dyn_2.png)  
+![preview](https://github.com/Choya5011/Poobar/blob/main/gallery/prev_split_uni_dyn.png)  
 
-**Regular**  
-![preview](https://github.com/Choya5011/Poobar/blob/main/gallery/preview.png)  
 ### Multi
-**Unified**
+**Regular**  
+![preview](https://github.com/Choya5011/Poobar/blob/main/gallery/prev_multi.png)  
+
+**Unified**  
 ![preview](https://github.com/Choya5011/Poobar/blob/main/gallery/multi_uni.jpg)  
 
-**Regular**  
-![preview](https://github.com/Choya5011/Poobar/blob/main/gallery/preview_2.png)  
-
 ## Amethyst-like Gallery
-![amethyst_preview](https://github.com/Choya5011/Poobar/blob/main/gallery/preview_3.png)
+![amethyst_preview](https://github.com/Choya5011/Poobar/blob/main/gallery/prev_amethyst.png)
 
 ## General Gallery
 ### Fluent Control Panel
