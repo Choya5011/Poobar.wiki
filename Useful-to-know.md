@@ -1,8 +1,7 @@
 **DISCLAIMER: this section contains component recommendations that can help expand the theme outside its stock capabilities & visuals. These are merely suggestions nor should you expect extensive support from me on implementing these.**  
 
-### Updating 
-If there has been an update you can choose for either a full re-install or just replacing the updated files.  
-Just replacing the ```poobar-scripts``` folder if only the scripts have been modified for example.  
+### Updating  
+Download the new version and install as usual, if the version notes any directory changes it is recommended to delete the old ```poobar-scripts``` folder. This prevents unused files.  
 Note that a full re-install will reset any settings you may have modified in your personal install since the CUI config will get replaced.  
 A full re-install is generally recommended as changed script properties could leave unused duplicate properties behind, an updated CUI config prevents that.
 
@@ -25,9 +24,10 @@ It is recommended to delete it if there are no plans to use it.
 * Component recommendations for customizing the title bar: [UI-Wizard](https://github.com/The-Wizardium/UI-Wizard/) | [foo_openhacks](https://github.com/ttsping/foo_openhacks) | UI Hacks (32-bit)
 
 ### Stats tracking
-* Playcount toggle in PL view: ```foo_playcount``` or ```lastfm_playcount```. Both components store their own local DB.
-* personal rec: The ```foo_lastfm_playcount_sync``` component includes the option of syncing likes to last.fm.
-* personal rec: [foo_scrobble](https://www.foobar2000.org/components/view/foo_scrobble) is a component that syncs playcount/scrobbles to last.fm.
+* Playcount toggle in PL view uses ```foo_playcount```.
+* Not included: [foo_scrobble](https://www.foobar2000.org/components/view/foo_scrobble) component that syncs playcount/scrobbles to last.fm.
+* Legacy: ```foo_lastfm_playcount_sync``` component includes the option of syncing likes to last.fm. No longer available from official source, Fluent Control Panel supports it for users that have access to the component.
+
 
 ### Lyrics
 * The font used for Lyrics in this theme is "UD Digi Kyokasho NP-B, 24pt". To change font if not imported properly:
