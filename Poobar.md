@@ -50,6 +50,7 @@ Note that the waveform must always be the topmost panel inside the control panel
 
 
 ## Poobar Main Panel
+**Description**  
 All panels are placed inside one main JSplitter with the MP script as panel placement script.
 
 Relies on (custom) panel captions to place panels. These are accessible inside the CUI layout editor.  
@@ -63,11 +64,54 @@ The ```window``` ```GetPanel(caption)``` is used in this case which relies on th
 
 If the caption of any of the panels are changed & the MP script isn't adjusted for it the MP can not fetch the panel.
 
+**Example Usage**  
+```
+// include layout.js
+include(fb.ProfilePath + 'poobar-scripts\\poobar\\helpers\\poo_layout.js');
+/**
+ * Assuming control panel and playlist view are the panel captions
+ * these will be turned into layout.p.p1 and p2 later on
+*/
+const panelNames = ['Control Panel', 'playlistview'];
+let layout = new _layout(panelNames, 150, ppt.unify.enabled); // 150 is default debounce delay, unify is a boolean
+
+// configure blocks: horizontal, halfscreen, normalvertical, narrowvertical, miniplayer, miniplayer_2
+const controlpanelHeight = 140;
+
+layout.horizontal({
+    func: () => {
+        if (layout.p.p1) { layout.p.p1.Move(0, 0, ww, controlpanelHeight); layout.p.p1.ShowCaption = false; layout.p.p1.Locked = true; layout.p.p1.Hidden = false; }
+        if (layout.p.p2) { layout.p.p2.Move(0, 0, ww, wh - controlpanelHeight); layout.p.p2.ShowCaption = false; layout.p.p2.Locked = true; layout.p.p2.Hidden = false; }
+    },
+    debouncefunc: () => {
+        /**
+         * this example does not use debouncefunc, but this block is dedicated to panel placement that requires a delay, func is instant.
+         * anything inside this gets hidden and frozen during a resize. It is useful for items that are heavier to resize, for example a tabstack with a lot of items.
+         * this prevents resizing stutter during manual resizing, stutter concerns do not matter when using snap layouts.
+         * But if there were a third heavy panel it would go: if (layout.p.p3) { your code (Adjust PanelObject Members/Methods such as .Move (see JSplitter PanelObject docs)) }
+        */
+    },
+    delay: 200 // custom debouncefunc delay for **this block**, ignores the earlier set default of 150. Does not affect other blocks like the halfscreen block.
+});
+
+layout.miniplayer_2({
+    func () => {
+        if (panel.p.p1) { panel.p.p1.Move(0, 0, ww, wh); layout.p.p1.ShowCaption = false; layout.p.p1.Locked = true; layout.p.p1.Hidden = false; } } // control panel fullscreen
+        if (panel.p.p2) panel.p.p2.Hidden = true; // hide playlistview
+    }
+});
+
+function on_size(width, height) {
+    layout.update(); // call update in on_size
+}
+```
+This example only addresses 2 of the 6 window states. This means it will only react when the window is in these states, in the other states it will freeze and do nothing. Thus those must be filled out too.
+
 **Customization:**
 * For basic layout adjustment such as adjusting control panel height the main panels properties need to be accessed:
     * Preferences -> Display -> Columns UI -> Layout -> select [topmost JSplitter](#theme-structure) -> Configure panel... -> Properties
     * This provides 4 basic adjustments, deeper layout adjustment requires editing the script.
-* For deeper customization or making custom themes responsive the script contains the updateLayout function, see its instruction comment inside the script for further info on customizing this.
+* For deeper customization or making custom themes "responsive" the script contains the updateLayout function, see its instruction comment inside the script for further info on customizing this.
 
 ## poobar tabs
 A tab script that scales with tab panel size & adjusts tabs to take all horizontal/vertical space depending on chosen orientation.
