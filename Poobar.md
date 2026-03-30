@@ -65,22 +65,26 @@ The ```window``` ```GetPanel(caption)``` is used in this case which relies on th
 If the caption of any of the panels are changed & the MP script isn't adjusted for it the MP can not fetch the panel.
 
 **Example Usage**  
+This is small example, to see a full setup see ```poo_mp_split.js```, ```poo_mp_multi.js``` in the [complete](https://github.com/Choya5011/Poobar/tree/main/profile/poobar-scripts/poobar/complete) directory, or ```amethyst_mp.js```
+See the ```example``` layout to see this example panel placement script in action.
 ```
 // include layout.js
 include(fb.ProfilePath + 'poobar-scripts\\poobar\\helpers\\poo_layout.js');
+
+let ww, wh = 0; // see on_size
+const controlpanelHeight = 140;
 /**
  * Assuming control panel and playlist view are the panel captions
  * these will be turned into layout.p.p1 and p2 later on
 */
-const panelNames = ['Control Panel', 'playlistview'];
-let layout = new _layout(panelNames, 150, ppt.unify.enabled); // 150 is default debounce delay, unify is a boolean
+const panelNames = ['control panel', 'playlistview'];
+let layout = new _layout(panelNames, 150, false); // 150 is default debounce delay, unify is a boolean
 
 // configure blocks: horizontal, halfscreen, normalvertical, narrowvertical, miniplayer, miniplayer_2
-const controlpanelHeight = 140;
 
 layout.horizontal({
     func: () => {
-        if (layout.p.p1) { layout.p.p1.Move(0, 0, ww, controlpanelHeight); layout.p.p1.ShowCaption = false; layout.p.p1.Locked = true; layout.p.p1.Hidden = false; }
+        if (layout.p.p1) { layout.p.p1.Move(0, wh - controlpanelHeight, ww, controlpanelHeight); layout.p.p1.ShowCaption = false; layout.p.p1.Locked = true; layout.p.p1.Hidden = false; }
         if (layout.p.p2) { layout.p.p2.Move(0, 0, ww, wh - controlpanelHeight); layout.p.p2.ShowCaption = false; layout.p.p2.Locked = true; layout.p.p2.Hidden = false; }
     },
     debouncefunc: () => {
@@ -95,17 +99,21 @@ layout.horizontal({
 });
 
 layout.miniplayer_2({
-    func () => {
-        if (panel.p.p1) { panel.p.p1.Move(0, 0, ww, wh); layout.p.p1.ShowCaption = false; layout.p.p1.Locked = true; layout.p.p1.Hidden = false; } } // control panel fullscreen
-        if (panel.p.p2) panel.p.p2.Hidden = true; // hide playlistview
+    func: () => {
+        if (layout.p.p1) { layout.p.p1.Move(0, 0, ww, wh); layout.p.p1.ShowCaption = false; layout.p.p1.Locked = true; layout.p.p1.Hidden = false; } // control panel fullscreen
+        if (layout.p.p2) layout.p.p2.Hidden = true; // hide playlistview
     }
 });
 
 function on_size(width, height) {
+	ww = window.Width;
+    wh = window.Height;
+    if (!ww || !wh) return;
+	
     layout.update(); // call update in on_size
 }
 ```
-This example only addresses 2 of the 6 window states. This means it will only react when the window is in these states, in the other states it will freeze and do nothing. Thus those must be filled out too.
+This example only addresses 2 of the 6 window states.
 
 **Customization:**
 * For basic layout adjustment such as adjusting control panel height the main panels properties need to be accessed:
