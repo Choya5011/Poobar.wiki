@@ -27,7 +27,8 @@ Unified: unified background rendering across panels.
 ![amethyst_preview](https://github.com/Choya5011/Poobar/blob/main/gallery/prev_amethyst.png)
 
 ## General Gallery
-### Fluent Control Panel
+### Control Panel
+Fluent Control Panel (mod)
 ![Control Panel](https://github.com/Choya5011/Poobar/blob/main/gallery/control_panel.png)
 ![Control Panel](https://github.com/Choya5011/Poobar/blob/main/gallery/control_panel_sb.jpg)
 ![Control Panel](https://github.com/Choya5011/Poobar/blob/main/gallery/control_panel_wf.jpg)
