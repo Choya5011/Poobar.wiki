@@ -39,5 +39,5 @@ Fluent Control Panel (mod)
 [wiki](https://github.com/Choya5011/Poobar/wiki/Poobar#poobar-tabs)
 
 ### Mini Player 
-If window gets small enough. Smallest state is Fluent Control Panel only.
+If window gets small enough. Smallest state is Control Panel only.
 ![Mini player](https://github.com/Choya5011/Poobar/blob/main/gallery/mini_player.png)
